@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://islamaoudia.github.io/sitemap.xml
