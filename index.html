@@ -1,4 +1,224 @@
----
-layout: home
-# Index page
----
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b101c">
+  <meta name="description" content="Aoudia Islam, computer science student at ENSCS in Algiers. Explore my projects, CTF results and writing on what I learn.">
+  <link rel="canonical" href="https://islamaoudia.github.io/">
+  <meta property="og:title" content="Aoudia Islam · Computer Science &amp; CTF">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://islamaoudia.github.io/">
+  <meta property="og:description" content="Computer science student at ENSCS in Algiers. Explore my projects, CTF results and writing.">
+  <meta property="og:image" content="https://islamaoudia.github.io/assets/room/room.webp">
+  <meta property="og:image:alt" content="A pixel-art study overlooking a rainy city at night.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Aoudia Islam · Computer Science &amp; CTF</title>
+  <link rel="icon" href="assets/room/leo.svg">
+  <link rel="stylesheet" href="assets/room/room.css">
+  <script defer src="assets/room/room.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 8q4 4 0 8M19 5q7 7 0 14"/></symbol>
+  <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/></symbol>
+  <symbol id="open" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M3 13 13 3H4m9 0v9"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path d="M9 21v-3q-4 1-5-2l-1-1m12 6v-4q0-1.5-1-2c4-.5 6-2 6-6q0-2-1.5-3.5.5-1.5 0-3-2 .1-4 1.5-3-.8-6 0-2-1.4-4-1.5-.5 1.5 0 3Q3 7 3 9c0 4 2 5.5 6 6q-1 .8-1 2"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 11v6m0-10v.5M11.5 11v6m0-3a2.8 2.8 0 0 1 5.6 0v3"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4q4-2 8 0t7 0v10q-4 2-8 0t-7 0"/></symbol>
+  <symbol id="weather" viewBox="0 0 24 24"><path d="M5 14H3V9h3V6h2V4h7v2h2v3h4v5H5Zm2 3v2m5-2v4m5-4v2"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 16">
+    <path fill="#371d2b" d="M0 0h24v16H0z"/>
+    <path fill="#e0a461" d="M1 1h22v13H1z"/>
+    <path fill="#ffe3ac" d="M1 1h22v2h-3v2h-3v2h-3v2h-4V7H7V5H4V3H1z"/>
+    <path fill="#96543b" d="M1 3h3v2H1zm3 2h3v2H4zm3 2h10v2H7zm10-2h3v2h-3zm3-2h3v2h-3z"/>
+    <path fill="#922d31" d="M10 7h4v4h-4z"/><path fill="#fa6148" d="M10 7h3v2h-3z"/>
+  </symbol>
+  <symbol id="shield" viewBox="0 0 20 20">
+    <path fill="#478ca0" d="M2 2h5V1h6v1h5v10h-2v3h-2v2h-2v2H8v-2H6v-2H4v-3H2z"/>
+    <path fill="#94f6db" d="M2 2h5V1h6v1h5v2h-6V3H8v1H4v8H2zM4 12h2v3H4zm2 3h2v2H6zm2 2h2v2H8z"/>
+    <path fill="#193342" d="M5 5h3V4h4v1h3v6h-2v2h-2v2H9v-2H7v-2H5z"/>
+    <path fill="#94f6db" d="M6 8h2v2H6zm2 2h2v2H8zm2-2h2v2h-2zm2-2h2v2h-2z"/>
+  </symbol>
+  <symbol id="octo" viewBox="0 0 20 20">
+    <path fill="#a491f7" d="M6 2h8v2h2v9h2v-2h2v4h-5v-2h-2v3h2v2h-4v-5H9v5H5v-2h2v-3H5v2H0v-4h2v2h2V4h2z"/>
+    <path fill="#ddd4ff" d="M6 2h6v2H6zm-2 2h2v3H4z"/>
+    <path fill="#211b46" d="M6 7h2v3H6zm6 0h2v3h-2z"/>
+  </symbol>
+  <symbol id="book" viewBox="0 0 20 20">
+    <path fill="#ec975d" d="M3 1h14v18H3z"/><path fill="#ffe0a9" d="M4 14h13v3H4zM7 4h7v2H7z"/><path fill="#754052" d="M2 2h3v12H2zm0 12h2v4H2z"/>
+  </symbol>
+</svg>
+<main>
+  <header>
+    <div class="identity">
+      <img src="assets/room/leo.svg" class="mark" width="60" height="60" alt="">
+      <div>
+        <h1><span>Aoudia Islam</span><svg id="wordmark" aria-hidden="true" viewBox="0 0 78 9"></svg></h1>
+        <p data-en="Computer science student · CTF player" data-fr="Étudiant en informatique · Joueur de CTF">Computer science student · CTF player</p>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="sound" class="square" type="button" aria-pressed="true" aria-label="Navigation sound"><svg class="icon"><use href="#speaker"/></svg></button>
+      <div class="language" role="group" aria-label="Language">
+        <button type="button" lang="en" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" lang="fr" data-lang="fr" aria-pressed="false">Français</button>
+      </div>
+    </div>
+  </header>
+  <div class="map">
+  <section class="room" aria-label="Interactive room">
+    <div class="scene">
+      <img src="assets/room/room.webp" fetchpriority="high" width="1774" height="887" class="art" alt="Aoudia Islam at his desk at 3 a.m. with Leo, his orange cat, beside the rainy window.">
+      <div class="glass" aria-hidden="true"><canvas id="rain" width="708" height="164"></canvas></div>
+      <button class="cat" type="button" aria-label="Pet Leo"><span class="purr" role="status"></span></button>
+      <svg class="envelope pixel" aria-hidden="true" viewBox="0 0 24 16"><use href="#mail"/></svg>
+    </div>
+  </section>
+  <nav class="pins" aria-label="Explore">
+    <a class="pin about up" href="#about" aria-haspopup="dialog" data-sheet="about" data-zone="37 31 23 67" style="--x:48.5%;--y:86%">
+      <span class="tag"><b>01</b><span data-en="About me" data-fr="À propos">About me</span></span><i></i>
+    </a>
+    <a class="pin projects down" href="#projects" aria-haspopup="dialog" data-sheet="projects" data-zone="56 31 23 31" style="--x:67.5%;--y:22%">
+      <span class="tag"><b>02</b><span data-en="Projects" data-fr="Projets">Projects</span></span><i></i>
+    </a>
+    <a class="pin writeups up" href="#writeups" aria-haspopup="dialog" data-sheet="writeups" data-zone="68 67 12 14" style="--x:74%;--y:90%">
+      <span class="tag"><b>03</b><span data-en="Writeups" data-fr="Articles">Writeups</span></span><i></i>
+    </a>
+    <a class="pin ctf down" href="#ctf" aria-haspopup="dialog" data-sheet="ctf" data-zone="4 12 16 18" style="--x:12%;--y:8%">
+      <span class="tag"><b>04</b><span data-en="CTF & awards" data-fr="Palmarès">CTF & awards</span></span><i></i>
+    </a>
+    <a class="pin terminal down" href="#terminal" aria-haspopup="dialog" data-sheet="terminal" data-zone="25 31 16 30" style="--x:33%;--y:22%">
+      <span class="tag"><b>05</b><span data-en="Terminal" data-fr="Terminal">Terminal</span></span><i></i>
+    </a>
+    <a class="pin contact up" href="#contact" aria-haspopup="dialog" data-sheet="contact" data-zone="2 71 14 10" style="--x:10%;--y:90%">
+      <span class="tag"><b>06</b><span data-en="Contact" data-fr="Contact">Contact</span></span><i></i>
+    </a>
+  </nav>
+  </div>
+  <footer>
+    <div class="links">
+      <a href="https://github.com/islamaoudia" target="_blank" rel="noopener"><svg class="icon"><use href="#github"/></svg>GitHub</a>
+      <a href="https://www.linkedin.com/in/islam-aoudia-22157b376/" target="_blank" rel="noopener"><svg class="icon"><use href="#linkedin"/></svg>LinkedIn</a>
+      <a href="https://ctftime.org/user/253066" target="_blank" rel="noopener"><svg class="icon"><use href="#flag"/></svg>CTFtime</a>
+    </div>
+    <div class="status"><svg class="icon"><use href="#weather"/></svg><span data-en="03:00 AM" data-fr="03 h 00">03:00 AM</span><button class="square" id="expand" aria-label="View full artwork"><svg class="icon"><use href="#open"/></svg></button></div>
+  </footer>
+</main>
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <div class="bar">
+    <div class="bar-title"><span id="num"></span><h2 id="sheet-title"></h2></div>
+    <div class="language" role="group" aria-label="Language">
+      <button type="button" lang="en" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" lang="fr" data-lang="fr" aria-pressed="false">Français</button>
+    </div>
+    <button class="square dismiss" autofocus aria-label="Close"><svg class="icon"><use href="#close"/></svg></button>
+  </div>
+  <div class="copy" id="about">
+    <div class="headline"><img src="assets/room/leo.svg" alt="" width="48" height="48"><h3>Aoudia Islam</h3></div>
+    <p data-en="I’m a second-year computer science student at ENSCS in Algiers, with a focus on cybersecurity. I enjoy exploring new areas of computer science by building small projects and writing about what I learn." data-fr="Je suis étudiant en deuxième année d’informatique à l’ENSCS d’Alger, avec une orientation en cybersécurité. J’aime découvrir de nouveaux domaines de l’informatique en réalisant de petits projets et en partageant ce que j’apprends par écrit."></p>
+    <p data-en="I enjoy low-level programming in C and reverse engineering. What I find most rewarding is tracing a program’s unexpected behavior back to a small detail I overlooked." data-fr="J’aime la programmation bas niveau en C et la rétro-ingénierie. Ce qui me plaît le plus, c’est de comprendre comment un détail qui m’avait échappé peut expliquer le comportement inattendu d’un programme."></p>
+    <p data-en="I compete in Capture the Flag (CTF) events as GOTcha with C0mp13x_7he0r3m. Pwn is my favorite category. In my writeups, I try to make difficult concepts easier to follow by sharing how I worked through them." data-fr="Je participe à des compétitions de Capture the Flag (CTF) avec l’équipe C0mp13x_7he0r3m sous le pseudonyme GOTcha. Ma catégorie préférée est le Pwn. Dans mes articles, j’explique mon cheminement pour rendre les notions complexes plus accessibles."></p>
+    <h4 data-en="Clubs" data-fr="Vie associative"></h4>
+    <dl>
+      <div><dt>Shellmates</dt><dd data-en="Technical Department" data-fr="Département technique"></dd></div>
+      <div><dt>Cyber Innovators Club (CIC)</dt><dd data-en="Cybersecurity Department" data-fr="Département cybersécurité"></dd></div>
+    </dl>
+  </div>
+  <div class="copy" id="projects">
+    <article>
+      <div class="headline"><svg class="pixel" aria-hidden="true"><use href="#shield"/></svg><div>
+        <h3>Complex Shield</h3>
+        <small data-en="1st place · CICONIX CTF & Hackathon" data-fr="1ʳᵉ place · CTF et hackathon CICONIX"></small>
+      </div></div>
+      <p data-en="My team, C0mp13x_7he0r3m, built a reverse proxy to protect web services from surges in traffic. It uses Redis to keep track of how many requests each client can make. A token bucket lets short bursts through while limiting sustained traffic." data-fr="Avec mon équipe, C0mp13x_7he0r3m, j’ai développé un proxy inverse pour protéger les services web contre les pics de trafic. Redis conserve le quota de requêtes de chaque client. Un système de jetons tolère les pointes brèves tout en limitant le débit sur la durée."></p>
+      <a class="action" href="https://github.com/islamaoudia/Anti-DOS" target="_blank" rel="noopener"><span data-en="View on GitHub" data-fr="Voir sur GitHub"></span><svg class="icon"><use href="#arrow"/></svg></a>
+    </article>
+    <article id="octoscan">
+      <div class="headline"><svg class="pixel" aria-hidden="true"><use href="#octo"/></svg><div>
+        <h3>OctoScan</h3>
+        <small data-en="3rd place · GOMYCODE × NVIDIA" data-fr="3ᵉ place · GOMYCODE × NVIDIA"></small>
+      </div></div>
+      <p data-en="We added an AI analyst to an open-source security scanner. Its job is to review the findings after a scan and help the person reading the report make sense of them. We presented it in the Agent Loop Builder track." data-fr="Nous avons ajouté un agent d’IA à un scanner de sécurité open source. Il examine les résultats de l’analyse pour aider le lecteur à interpréter le rapport. Nous avons présenté le projet dans la catégorie Agent Loop Builder."></p>
+      <a class="action" href="https://github.com/islamnyx/OctoScan" target="_blank" rel="noopener"><span data-en="View on GitHub" data-fr="Voir sur GitHub"></span><svg class="icon"><use href="#arrow"/></svg></a>
+    </article>
+  </div>
+  <div class="copy" id="writeups">
+    <article>
+      <div class="headline"><svg class="pixel" aria-hidden="true"><use href="#book"/></svg><div>
+        <h3 lang="en">Pwning “Under The Web”</h3>
+        <small>Hack The Box · <time datetime="2026-11-19" data-en="19 November 2026" data-fr="19 novembre 2026"></time></small>
+      </div></div>
+      <p data-en="My first CTF writeup starts with a question I like about web challenges. What happens when the PHP code hands work off to C?" data-fr="Mon premier article de CTF part d’une question qui m’intéresse dans les épreuves web. Que se passe-t-il quand le code PHP passe le relais à une extension écrite en C ?"></p>
+      <p data-en="I follow the program from a PHP page into a custom C extension and explain how PHP manages the memory they share." data-fr="Je suis le parcours du programme depuis une page PHP jusqu’à une extension en C et j’explique comment PHP gère la mémoire qu’elles partagent."></p>
+      <div class="topics"><span>Pwn</span><span>Heap</span><span>PHP</span><span>LFI</span></div>
+      <a class="action primary" href="https://medium.com/@isl.aoudia/pwning-under-the-web-f1131eac17f9" target="_blank" rel="noopener"><span data-en="Read on Medium" data-fr="Lire sur Medium (en anglais)"></span><svg class="icon"><use href="#arrow"/></svg></a>
+    </article>
+  </div>
+  <div class="copy" id="ctf">
+    <h3>C0mp13x_7he0r3m</h3>
+    <small data-en="GOTcha · Pwn & reverse engineering" data-fr="GOTcha · Pwn et rétro-ingénierie"></small>
+    <p data-en="I compete in Capture the Flag (CTF) events with my team. I especially enjoy working backward from a compiled program to understand how it behaves." data-fr="Je participe à des compétitions de Capture the Flag (CTF) en équipe. J’aime surtout les épreuves où il faut partir d’un programme compilé pour comprendre son fonctionnement."></p>
+    <h4 data-en="Competition results" data-fr="Résultats en compétition"></h4>
+    <div class="result">
+      <b data-en="1st" data-fr="1ʳᵉ"></b>
+      <div><span id="event-ciconix">CICONIX CTF &amp; Hackathon</span><small><a href="#projects">Complex Shield <span aria-hidden="true">→</span></a></small></div>
+      <a class="post-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7431086040456728576/" target="_blank" rel="noopener noreferrer" aria-labelledby="post-ciconix event-ciconix">
+        <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg><span id="post-ciconix">LinkedIn</span><span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="result">
+      <b data-en="3rd" data-fr="3ᵉ"></b>
+      <div><span id="event-alpha">AlphaCTF</span></div>
+      <a class="post-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7539060710312652800/" target="_blank" rel="noopener noreferrer" aria-labelledby="post-alpha event-alpha">
+        <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg><span id="post-alpha">LinkedIn</span><span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="result">
+      <b data-en="3rd" data-fr="3ᵉ"></b>
+      <div><span id="event-gomycode">GOMYCODE × NVIDIA Hackathon</span><small><a href="#octoscan">OctoScan · Agent Loop Builder <span aria-hidden="true">→</span></a></small></div>
+      <a class="post-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7514764006734200832/" target="_blank" rel="noopener noreferrer" aria-labelledby="post-gomycode event-gomycode">
+        <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg><span id="post-gomycode">LinkedIn</span><span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <a class="action" href="https://ctftime.org/user/253066" target="_blank" rel="noopener"><span data-en="My CTFtime profile" data-fr="Mon profil CTFtime"></span><svg class="icon"><use href="#arrow"/></svg></a>
+  </div>
+  <div class="copy" id="terminal">
+    <div class="console">
+      <div class="console-title"><span aria-hidden="true">◆</span> GOTcha@03am <span>~/portfolio</span></div>
+      <p data-en="Pick a command or type it below. Try leo." data-fr="Choisis une commande ou saisis-la ci-dessous. Essaie leo."></p>
+      <div class="commands">
+        <button type="button">whoami</button><button type="button">projects</button><button type="button">writeups</button>
+        <button type="button">ctf</button><button type="button">contact</button><button type="button">leo</button><button type="button">clear</button>
+      </div>
+      <div id="output" role="log" aria-live="polite"></div>
+      <form id="prompt">
+        <label for="command">~ $</label>
+        <input id="command" maxlength="48" aria-label="Portfolio command" spellcheck="false" autocomplete="off" autocapitalize="none">
+        <button type="submit" aria-label="Enter">↵</button>
+      </form>
+    </div>
+  </div>
+  <div class="copy" id="contact">
+    <div class="headline"><svg class="pixel" aria-hidden="true"><use href="#mail"/></svg>
+      <h3 data-en="Get in touch" data-fr="Me contacter"></h3>
+    </div>
+    <p data-en="Have a question about a project or an idea you’d like to explore together? Send me a message on LinkedIn." data-fr="Une question sur un projet ou une idée que tu aimerais explorer avec moi ? Écris-moi sur LinkedIn."></p>
+    <a class="action primary" href="https://www.linkedin.com/in/islam-aoudia-22157b376/" target="_blank" rel="noopener"><span data-en="Message me on LinkedIn" data-fr="M’écrire sur LinkedIn"></span><svg class="icon"><use href="#arrow"/></svg></a>
+    <h4 data-en="Other profiles" data-fr="Autres profils"></h4>
+    <div class="profiles">
+      <a href="https://github.com/islamaoudia" target="_blank" rel="noopener">GitHub <span>islamaoudia</span><svg class="icon"><use href="#arrow"/></svg></a>
+      <a href="https://ctftime.org/user/253066" target="_blank" rel="noopener">CTFtime <span>GOTcha</span><svg class="icon"><use href="#arrow"/></svg></a>
+      <a href="https://medium.com/@isl.aoudia" target="_blank" rel="noopener">Medium <span>@isl.aoudia</span><svg class="icon"><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+  <nav class="chapters" aria-label="Sections"><a id="prev" href="#contact"><span aria-hidden="true">←</span> <span class="destination"></span></a><a id="next" href="#projects"><span class="destination"></span> <span aria-hidden="true">→</span></a></nav>
+</dialog>
+<dialog id="artwork" aria-label="Room illustration">
+  <button class="square dismiss" autofocus aria-label="Close"><svg class="icon"><use href="#close"/></svg></button>
+  <div class="pan"><img src="assets/room/room.webp" alt="" width="1774" height="887"></div>
+</dialog>
+</body>
+</html>

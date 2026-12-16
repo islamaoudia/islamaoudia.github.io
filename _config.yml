@@ -4,10 +4,10 @@ theme: jekyll-theme-chirpy
 lang: en
 timezone: Africa/Algiers
 
-title: Islam Aoudia
-tagline: Cybersecurity Student • Pwn CTF Player
+title: Aoudia Islam
+tagline: Computer science student · CTF player
 description: >-
-  2nd-year cybersecurity student at ENSCS and Pwn CTF player.
+  Second-year computer science student at ENSCS in Algiers and CTF player.
 
 url: "https://islamaoudia.github.io"
 
@@ -18,7 +18,7 @@ twitter:
   username:
 
 social:
-  name: Islam Aoudia
+  name: Aoudia Islam
   email:
   links:
     - https://github.com/islamaoudia
@@ -55,8 +55,8 @@ pageviews:
 
 theme_mode: dark
 cdn:
-avatar: https://github.com/islamaoudia.png
-social_preview_image:
+avatar: /assets/room/leo.svg
+social_preview_image: /assets/room/room.webp
 toc: true
 
 actions:
@@ -94,7 +94,6 @@ pwa:
     enabled: false
     deny_paths:
 
-paginate: 10
 baseurl: ""
 
 # ------------ The following options are not recommended to be modified ------------------
@@ -125,6 +124,10 @@ defaults:
       toc: true
       permalink: /posts/:title/
   - scope:
+      path: _posts/2026-11-19-pwning-under-the-web.md
+    values:
+      layout: room-link
+  - scope:
       path: _drafts
     values:
       comments: false
@@ -132,7 +135,7 @@ defaults:
       path: ""
       type: tabs
     values:
-      layout: page
+      layout: room-link
       permalink: /:title/
 
 sass:
@@ -161,8 +164,8 @@ exclude:
 jekyll-archives:
   enabled: [categories, tags]
   layouts:
-    category: category
-    tag: tag
+    category: room-link
+    tag: room-link
   permalinks:
     tag: /tags/:name/
     category: /categories/:name/
